@@ -32,23 +32,7 @@ public class MainActivity extends AppCompatActivity {
         Button NEXT = findViewById(R.id.NEXT);
         ImageView zdjecie = findViewById(R.id.zdjecie);
 
-        aktualizujWidok(ImageView zdjecie);
-        PREV.setOnClickListener(v -> {
-            karuzela = (karuzela-1 + zdjecia.length) % zdjecia.length;
-            aktualizujWidok(zdjecie);
-        });
-        NEXT.setOnClickListener(v -> {
-            karuzela = (karuzela+1) % zdjecia.length;
-            aktualizujWidok(zdjecie);
-        });
-    }
 
-    public aktualizujWidok(ImageView zdjecie){
-        String[] dane = posty.get(karuzela).split(":");
-        String nazwaZdjecia = dane[0];
-
-        int idZdjecia = getResources().getIdentifier(nazwaZdjecia, "drawable", getPackageName());
-        zdjecie.setImageResource(idZdjecia);
     }
 
     // Przycisk "Poprzednie" – przejście do poprzedniego zdjęcia
