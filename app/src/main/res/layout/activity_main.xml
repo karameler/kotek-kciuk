@@ -18,20 +18,16 @@
         android:textColor="@color/white"
         android:textSize="30dp" />
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="267dp"
-        android:orientation="vertical">
 
         <ImageView
             android:id="@+id/zdjecie"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
             app:srcCompat="@drawable/alezigma" />
 
 
 
-    </LinearLayout>
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -77,8 +73,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content">
 
-            <com.google.android.material.textfield.TextInputEditText
 
+
+            <com.google.android.material.textfield.TextInputEditText
+android:inputType="number"
                 android:id="@+id/editTextNumber"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -103,7 +101,7 @@
         android:id="@+id/textView2"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="autor:nowak patryk"
+        android:text="autor:234820934  nie pamiętam pesel"
         android:textColor="@color/black"
         android:textSize="20dp"
         android:layout_weight="0.2"
